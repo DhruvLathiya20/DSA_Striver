@@ -321,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -698,4 +699,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0561-array-partition) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
