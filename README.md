@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0561-array-partition) |
+| [0624-maximum-distance-in-arrays](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0624-maximum-distance-in-arrays) |
 | [0735-asteroid-collision](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0860-lemonade-change) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0561-array-partition) |
+| [0624-maximum-distance-in-arrays](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0624-maximum-distance-in-arrays) |
 | [0860-lemonade-change](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DhruvLathiya20/DSA_Striver/tree/master/0921-minimum-add-to-make-parentheses-valid) |
